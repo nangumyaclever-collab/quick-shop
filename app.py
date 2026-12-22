@@ -6,7 +6,7 @@ def home():
     return '''
 <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quick Shop</title></head>
-<body style="font-family:sans-serif;background:#f5f5f5;padding:15px;text-align:center">
+<body style="font-family:sans-serif;background:linear-gradient(135deg,#FF8C00,#FFCC00,#25D366);background-attachment:fixed;padding:15px;text-align:center">
 <h1>🛍️ Quick Shop</h1>
 <p>Tap order, we deliver in Kampala</p>
 
