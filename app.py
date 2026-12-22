@@ -7,20 +7,20 @@ def home():
 <title>Quick Shop</title></head>
 <body style="font-family:sans-serif;background:linear-gradient(135deg,#FF8C00,#FFCC00,#25D366);background-attachment:fixed;padding:15px;text-align:center">
 <h1>🛍️ Quick Shop</h1>
-<p>Order, we deliver in Kampala</p>
+<p>Order, we deliver in Rukungiri</p>
 
 <div style="background:white;padding:15px;margin:10px;border-radius:15px">
-<h3>Rolex - UGX 5,000</h3>
+<h3>Rolex - UGX 7,000</h3>
 <button onclick="pick('Rolex UGX 5000')" style="background:#25D366;color:white;padding:12px 30px;border:none;border-radius:10px;font-size:16px">Order Now</button>
 </div>
 
 <div style="background:white;padding:15px;margin:10px;border-radius:15px">
-<h3>Chicken Pilau - UGX 12,000</h3>
+<h3>Chicken Pilau - UGX 59,000</h3>
 <button onclick="pick('Chicken Pilau UGX 12000')" style="background:#25D366;color:white;padding:12px 30px;border:none;border-radius:10px;font-size:16px">Order Now</button>
 </div>
 
 <div style="background:white;padding:15px;margin:10px;border-radius:15px">
-<h3>Fresh Juice - UGX 4,000</h3>
+<h3>Fresh Juice - UGX 8,000</h3>
 <button onclick="pick('Fresh Juice UGX 4000')" style="background:#25D366;color:white;padding:12px 30px;border:none;border-radius:10px;font-size:16px">Order Now</button>
 </div>
 
