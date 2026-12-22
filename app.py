@@ -8,6 +8,7 @@ def home():
 <body style="font-family:sans-serif;background:linear-gradient(135deg,#FF8C00,#FFCC00,#25D366);background-attachment:fixed;padding:15px;text-align:center">
 <h1>🛍️ Quick Shop</h1>
 <p>Order, we deliver in Rukungiri</p>
+<p>Made by Mr.programmer256</p>
 
 <div style="background:white;padding:15px;margin:10px;border-radius:15px">
 <h3>Rolex - UGX 7,000</h3>
