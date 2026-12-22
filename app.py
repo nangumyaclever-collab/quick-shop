@@ -28,6 +28,7 @@ def home():
 <h3 id="title">Your Order</h3>
 <input id="phone" type="tel" placeholder="Your phone number" style="width:90%;padding:12px;margin:8px;border-radius:10px;border:1px solid #ccc;font-size:16px"><br>
 <input id="loc" placeholder="Your location e.g. Wandegeya" style="width:90%;padding:12px;margin:8px;border-radius:10px;border:1px solid #ccc;font-size:16px"><br>
+<input id="email" type="email" placeholder="Your email" style="width:90%;padding:12px;margin:8px;border-radius:10px;border:1px solid #ccc;font-size:16px"><br>
 <button onclick="submitOrder()" style="background:#FF8C00;color:white;padding:14px 40px;border:none;border-radius:10px;font-size:17px;font-weight:bold">Submit Order</button>
 </div>
 
@@ -49,8 +50,9 @@ function pick(p){
 function submitOrder(){
  let phone=document.getElementById('phone').value;
  let loc=document.getElementById('loc').value;
- if(!phone||!loc){alert('Enter phone number and location');return;}
- let body='New Order%0AProduct: '+encodeURIComponent(product)+'%0APhone: '+encodeURIComponent(phone)+'%0ALocation: '+encodeURIComponent(loc);
+ let email=document.getElementById('email').value;
+if(!phone||!loc||!email){alert('Enter phone, email and location');return;}
+ let body='New Order%0AProduct: '+encodeURIComponent(product)+'%0APhone: '+encodeURIComponent(phone)+'%0AEmail: '+encodeURIComponent(email)+'%0ALocation: '+encodeURIComponent(loc);
  window.location.href='mailto:nangumyaclever@gmail.com?subject=New Quick Shop Order&body='+body;
 }
 </script>
